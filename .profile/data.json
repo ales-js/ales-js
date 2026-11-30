@@ -1,7 +1,7 @@
 {
- "key": "f1a126fb",
+ "key": "c1c8ad46",
  "stars": 1,
- "contributions": 315,
+ "contributions": 314,
  "repos": 2,
  "followers": 1,
  "languages": [
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
