@@ -1,7 +1,7 @@
 {
- "key": "5265143e",
+ "key": "41c88bbe",
  "stars": 1,
- "contributions": 314,
+ "contributions": 313,
  "repos": 2,
  "followers": 1,
  "languages": [
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
